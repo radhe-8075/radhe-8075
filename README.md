@@ -26,13 +26,7 @@
 
 ---
 
-## GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=radhe-8075&show_icons=true&theme=dark" alt="GitHub stats" />
-</p>
-
----
 
 ## Let's Connect
 
