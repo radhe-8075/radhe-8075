@@ -60,8 +60,20 @@
 </p>
 
 <p align="center"><b>Thanks for visiting my profile!</b></p>
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=radhe-8075&show_icons=true&theme=dark&hide=stars,issues,contribs&hide_rank=true&include_all_commits=true" alt="GitHub stats" />
+</p>
+
 ## GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=radhe-8075&theme=dark" alt="GitHub Streak" />
+</p>
+
+## Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=radhe-8075&theme=react-dark&hide_border=true" alt="Activity Graph" />
 </p>
