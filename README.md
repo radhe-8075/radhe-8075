@@ -26,8 +26,6 @@
 
 ---
 
-
-
 ## Let's Connect
 
 <p>
@@ -44,23 +42,6 @@
     <img src="https://img.shields.io/badge/Gmail-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
-
----
-
-## My LeetCode Journey
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/Neeraj_Baghel?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
-</p>
-
-<p align="center"><b>Thanks for visiting my profile!</b></p>
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=radhe-8075&show_icons=true&theme=dark&hide=stars,issues,contribs&hide_rank=true&include_all_commits=true" alt="GitHub stats" />
-</p>
-
-## GitHub Streak
 
 ---
 
@@ -82,12 +63,12 @@
   <img src="https://ghchart.rshah.org/2ea043/radhe-8075" alt="Contribution Chart" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=radhe-8075&theme=dark" alt="GitHub Streak" />
-</p>
+---
 
-## Contribution Activity
+## My LeetCode Journey
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=radhe-8075&theme=react-dark&hide_border=true" alt="Activity Graph" />
+  <img src="https://leetcard.jacoblin.cool/Neeraj_Baghel?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
 </p>
+
+<p align="center"><b>Thanks for visiting my profile!</b></p>
